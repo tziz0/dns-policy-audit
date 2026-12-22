@@ -1,0 +1,117 @@
+{
+ "profile": {
+  "da": {
+   "do": 1,
+   "status": 1
+  },
+  "grp": [
+   {
+    "PK": 1,
+    "group": "Trackers",
+    "action": {
+     "do": 0,
+     "status": 1
+    }
+   },
+   {
+    "PK": 2,
+    "group": "Exceptions",
+    "action": {
+     "do": 1,
+     "status": 1
+    }
+   },
+   {
+    "PK": 3,
+    "group": "Paused",
+    "action": {
+     "do": 0,
+     "status": 0
+    }
+   }
+  ],
+  "rule": [
+   {
+    "PK": "ads.example.com",
+    "order": 0,
+    "group": 1,
+    "action": {
+     "do": 0,
+     "status": 1
+    }
+   },
+   {
+    "PK": "metrics.example.net",
+    "order": 0,
+    "group": 1,
+    "action": {
+     "do": 0,
+     "status": 1
+    }
+   },
+   {
+    "PK": "*.telemetry.example.org",
+    "order": 0,
+    "group": 1,
+    "action": {
+     "do": 0,
+     "status": 1
+    }
+   },
+   {
+    "PK": "cdn.example.com",
+    "order": 0,
+    "group": 2,
+    "action": {
+     "do": 1,
+     "status": 1
+    }
+   },
+   {
+    "PK": "login.example.net",
+    "order": 0,
+    "group": 2,
+    "action": {
+     "do": 1,
+     "status": 1
+    }
+   },
+   {
+    "PK": "shop.example.org",
+    "order": 0,
+    "group": 3,
+    "action": {
+     "do": 0,
+     "status": 1
+    }
+   },
+   {
+    "PK": "zip",
+    "order": 0,
+    "group": 0,
+    "action": {
+     "do": 0,
+     "status": 1
+    }
+   },
+   {
+    "PK": "example.net",
+    "order": 0,
+    "group": 1,
+    "action": {
+     "do": 0,
+     "status": 1
+    }
+   },
+   {
+    "PK": "stats.example.com",
+    "order": 0,
+    "group": 1,
+    "action": {
+     "do": 0,
+     "status": 1
+    }
+   }
+  ]
+ }
+}

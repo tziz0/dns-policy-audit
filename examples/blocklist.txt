@@ -1,0 +1,3 @@
+# Domains blocked by a subscribed list
+assets.cdn.example.com
+tracker.example.com

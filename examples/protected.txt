@@ -1,0 +1,3 @@
+# Hosts that must always resolve
+login.example.net   # sign-in
+ocsp.example.net    # TLS certificate status

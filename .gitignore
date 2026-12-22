@@ -1,0 +1,5 @@
+__pycache__/
+# Real exports contain browsing history. Only the made-up ones belong here.
+*.csv
+*.json
+!/examples/*
